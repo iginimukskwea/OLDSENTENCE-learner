@@ -1,0 +1,280 @@
+{
+  "meta": {
+    "version": 1,
+    "description": "高校古文・大学受験向けマスター辞書。例文中の <u data-target=\"true\"> が傍線対象語句。",
+    "counts": {
+      "vocabulary": 10,
+      "grammar": 12
+    }
+  },
+  "vocabulary": [
+    {
+      "id": "v_aware",
+      "category": "vocab",
+      "word": "あはれなり",
+      "reading": "あはれなり",
+      "partOfSpeech": "形容動詞（ナリ活用）",
+      "meanings": ["しみじみと感じる", "趣深い", "かわいそうだ"],
+      "example": "<u data-target=\"true\">あはれなり</u>ける人の心かな。",
+      "translation": "しみじみと趣深い人の心だなあ。",
+      "note": "しみじみとした感動や情趣を表す。現代語の「あわれ」より広く、美しさ・懐かしさ・哀れさを含む。"
+    },
+    {
+      "id": "v_ito",
+      "category": "vocab",
+      "word": "いと",
+      "reading": "いと",
+      "partOfSpeech": "副詞",
+      "meanings": ["とても", "たいそう", "非常に"],
+      "example": "<u data-target=\"true\">いと</u>をかしきものなり。",
+      "translation": "とても趣があるものだ。",
+      "note": "程度を強める副詞。「とても・たいそう」の意で、古文で最頻出の副詞の一つ。"
+    },
+    {
+      "id": "v_utsukushi",
+      "category": "vocab",
+      "word": "うつくし",
+      "reading": "うつくし",
+      "partOfSpeech": "形容詞（シク活用）",
+      "meanings": ["かわいい", "いとしい", "美しい"],
+      "example": "<u data-target=\"true\">うつくし</u>き子なり。",
+      "translation": "かわいい子だ。",
+      "note": "現代語の「美しい」よりも「かわいい・いとしい」の意で使うことが多い。"
+    },
+    {
+      "id": "v_okashi",
+      "category": "vocab",
+      "word": "をかし",
+      "reading": "をかし",
+      "partOfSpeech": "形容詞（シク活用）",
+      "meanings": ["趣がある", "おもしろい", "美しい"],
+      "example": "<u data-target=\"true\">をかし</u>きもの多かり。",
+      "translation": "趣のあるものが多い。",
+      "note": "明るく知的なおかしみ・趣を表す。『枕草子』の中心となる語。"
+    },
+    {
+      "id": "v_ayashi",
+      "category": "vocab",
+      "word": "あやし",
+      "reading": "あやし",
+      "partOfSpeech": "形容詞（シク活用）",
+      "meanings": ["不思議だ", "怪しい", "みすぼらしい", "身分が低い"],
+      "example": "<u data-target=\"true\">あやし</u>き人のありきかな。",
+      "translation": "怪しい人の歩き方だなあ。",
+      "note": "「不思議だ・怪しい」のほか「みすぼらしい・身分が低い」の意もある。"
+    },
+    {
+      "id": "v_yukashi",
+      "category": "vocab",
+      "word": "ゆかし",
+      "reading": "ゆかし",
+      "partOfSpeech": "形容詞（シク活用）",
+      "meanings": ["見たい", "知りたい", "聞きたい", "心ひかれる"],
+      "example": "<u data-target=\"true\">ゆかし</u>きこと多く。",
+      "translation": "見たい（知りたい）ことが多い。",
+      "note": "心がひかれる意から、見たい・知りたい・聞きたいという願望を表す。"
+    },
+    {
+      "id": "v_medetashi",
+      "category": "vocab",
+      "word": "めでたし",
+      "reading": "めでたし",
+      "partOfSpeech": "形容詞（シク活用）",
+      "meanings": ["すばらしい", "立派だ", "喜ばしい"],
+      "example": "<u data-target=\"true\">めでたし</u>と人言ふ。",
+      "translation": "すばらしいと人が言う。",
+      "note": "現代語の「めでたい」とは異なり、「すばらしい・立派だ」とほめる意。"
+    },
+    {
+      "id": "v_tsurezure",
+      "category": "vocab",
+      "word": "つれづれなり",
+      "reading": "つれづれなり",
+      "partOfSpeech": "形容動詞（ナリ活用）",
+      "meanings": ["退屈だ", "もの寂しい", "暇だ"],
+      "example": "<u data-target=\"true\">つれづれなり</u>けるままに。",
+      "translation": "退屈であったのにまかせて。",
+      "note": "するべきこともなく退屈だ、もの寂しいという意。"
+    },
+    {
+      "id": "v_nakanaka",
+      "category": "vocab",
+      "word": "なかなか",
+      "reading": "なかなか",
+      "partOfSpeech": "副詞",
+      "meanings": ["かえって", "むしろ", "なまじっか"],
+      "example": "<u data-target=\"true\">なかなか</u>に人笑へ。",
+      "translation": "かえって人に笑われる。",
+      "note": "現代語の「なかなか」とは異なり、「かえって・むしろ」と逆接的に用いる。"
+    },
+    {
+      "id": "v_itooshi",
+      "category": "vocab",
+      "word": "いとほし",
+      "reading": "いとほし",
+      "partOfSpeech": "形容詞（シク活用）",
+      "meanings": ["かわいそうだ", "気の毒だ", "かわいい"],
+      "example": "<u data-target=\"true\">いとほし</u>く思ふ。",
+      "translation": "かわいそうに思う。",
+      "note": "「かわいそうだ・気の毒だ」が基本。対象をいとおしく思う気持ちも表す。"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g_ru",
+      "category": "grammar",
+      "word": "る",
+      "reading": "る",
+      "partOfSpeech": "助動詞",
+      "meanings": ["受身", "尊敬", "自発", "可能"],
+      "connection": "未然形接続",
+      "conjugationType": "下一段型",
+      "example": "人に笑は<u data-target=\"true\">る</u>。",
+      "translation": "人に笑われる。",
+      "note": "未然形に接続し、受身・尊敬・自発・可能の四つの意味をもつ。ここは受身。"
+    },
+    {
+      "id": "g_keri",
+      "category": "grammar",
+      "word": "けり",
+      "reading": "けり",
+      "partOfSpeech": "助動詞",
+      "meanings": ["過去", "詠嘆"],
+      "connection": "連用形接続",
+      "conjugationType": "ラ変型",
+      "example": "ふるさとを思ひ出で<u data-target=\"true\">けり</u>。",
+      "translation": "ふるさとを思い出した。",
+      "note": "連用形に接続する過去の助動詞。日記・物語では過去、和歌・会話では詠嘆を表す。"
+    },
+    {
+      "id": "g_kemu",
+      "category": "grammar",
+      "word": "けむ",
+      "reading": "けむ",
+      "partOfSpeech": "助動詞",
+      "meanings": ["過去推量", "過去の原因推量", "過去の伝聞"],
+      "connection": "連用形接続",
+      "conjugationType": "四段型",
+      "example": "いかが思ひ<u data-target=\"true\">けむ</u>。",
+      "translation": "どのように思ったのだろう。",
+      "note": "連用形に接続。過去推量が基本で、過去の原因推量・過去の伝聞の意もある。"
+    },
+    {
+      "id": "g_nari",
+      "category": "grammar",
+      "word": "なり",
+      "reading": "なり",
+      "partOfSpeech": "助動詞",
+      "meanings": ["伝聞", "推定"],
+      "connection": "終止形接続（ラ変型には連体形）",
+      "conjugationType": "ラ変型",
+      "example": "雨の降る<u data-target=\"true\">なり</u>。",
+      "translation": "雨が降るそうだ。",
+      "note": "終止形に接続する伝聞・推定の助動詞。断定の「なり」（体言・連体形接続）とは別語。"
+    },
+    {
+      "id": "g_mu",
+      "category": "grammar",
+      "word": "む",
+      "reading": "む",
+      "partOfSpeech": "助動詞",
+      "meanings": ["推量", "意志", "勧誘", "仮定", "婉曲"],
+      "connection": "未然形接続",
+      "conjugationType": "四段型",
+      "example": "いざ、見にいか<u data-target=\"true\">む</u>。",
+      "translation": "さあ、見に行こう。",
+      "note": "未然形に接続。推量・意志・勧誘・仮定・婉曲の意。ここは意志。"
+    },
+    {
+      "id": "g_beshi",
+      "category": "grammar",
+      "word": "べし",
+      "reading": "べし",
+      "partOfSpeech": "助動詞",
+      "meanings": ["当然", "可能", "意志", "推量", "命令"],
+      "connection": "終止形接続（ラ変型には連体形）",
+      "conjugationType": "ク活用型",
+      "example": "行く<u data-target=\"true\">べし</u>。",
+      "translation": "行くべきだ。",
+      "note": "終止形に接続。当然・可能・意志・推量・命令の意。文脈で見分ける。"
+    },
+    {
+      "id": "g_ki",
+      "category": "grammar",
+      "word": "き",
+      "reading": "き",
+      "partOfSpeech": "助動詞",
+      "meanings": ["過去", "直接経験"],
+      "connection": "連用形接続",
+      "conjugationType": "特殊活用",
+      "example": "花咲き<u data-target=\"true\">き</u>。",
+      "translation": "花が咲いた。",
+      "note": "連用形に接続する過去の助動詞。自分が直接経験した過去を表す。"
+    },
+    {
+      "id": "g_zu",
+      "category": "grammar",
+      "word": "ず",
+      "reading": "ず",
+      "partOfSpeech": "助動詞",
+      "meanings": ["打消", "否定"],
+      "connection": "未然形接続",
+      "conjugationType": "特殊活用（ず・ざり）",
+      "example": "何も見<u data-target=\"true\">ず</u>。",
+      "translation": "何も見ない。",
+      "note": "未然形に接続する打消の助動詞。連用形「ず」、連体形「ぬ」に注意。"
+    },
+    {
+      "id": "g_tari",
+      "category": "grammar",
+      "word": "たり",
+      "reading": "たり",
+      "partOfSpeech": "助動詞",
+      "meanings": ["完了", "存続"],
+      "connection": "連用形接続",
+      "conjugationType": "ラ変型",
+      "example": "花咲き<u data-target=\"true\">たり</u>。",
+      "translation": "花が咲いている。",
+      "note": "連用形に接続。完了（…た）と存続（…ている）の二つの意味をもつ。"
+    },
+    {
+      "id": "g_ramu",
+      "category": "grammar",
+      "word": "らむ",
+      "reading": "らむ",
+      "partOfSpeech": "助動詞",
+      "meanings": ["現在推量", "現在の原因推量", "伝聞・婉曲"],
+      "connection": "終止形接続（ラ変型には連体形）",
+      "conjugationType": "四段型",
+      "example": "月を見る<u data-target=\"true\">らむ</u>。",
+      "translation": "月を見ているだろう。",
+      "note": "終止形に接続。目の前にない現在の事柄を推量する。"
+    },
+    {
+      "id": "g_mashi",
+      "category": "grammar",
+      "word": "まし",
+      "reading": "まし",
+      "partOfSpeech": "助動詞",
+      "meanings": ["反実仮想", "ためらいの意志", "推定"],
+      "connection": "未然形接続（形容詞は連用形）",
+      "conjugationType": "特殊活用",
+      "example": "いかがはせ<u data-target=\"true\">まし</u>。",
+      "translation": "どうしたらよかっただろう。",
+      "note": "未然形に接続（形容詞・形容動詞は連用形）。反実仮想が基本。"
+    },
+    {
+      "id": "g_ji",
+      "category": "grammar",
+      "word": "じ",
+      "reading": "じ",
+      "partOfSpeech": "助動詞",
+      "meanings": ["打消推量", "打消意志"],
+      "connection": "未然形接続",
+      "conjugationType": "特殊活用",
+      "example": "行か<u data-target=\"true\">じ</u>。",
+      "translation": "行くまい。",
+      "note": "未然形に接続する打消推量・打消意志の助動詞。"
+    }
+  ]
+}
